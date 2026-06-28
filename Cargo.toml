@@ -1,0 +1,12 @@
+[package]
+name = "thread-pool"
+version = "0.1.0"
+authors = ["Junseop Weon <weonjs2129@gamil.com>"]
+edition = "2024"
+license = "Apache-2.0"
+homepage = "https://github.com/inggull/thread-pool-rs"
+description = "A simple Thread Pool"
+
+[dependencies]
+time = { path = "../time" }
+log = { path = "../log" }
